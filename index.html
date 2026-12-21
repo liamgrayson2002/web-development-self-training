@@ -3,136 +3,234 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HTML Training</title>
-    <link rel="shortcut icon" href="./img/html-logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="./css/style.css">
-    <style>
 
+    <title>HTML Training</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./img/html-logo.png" type="image/x-icon" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Internal CSS -->
+    <style>
       h1 {
         color: red;
       }
     </style>
   </head>
+
   <body>
-
-    <!-- h1, h2, h3, h4, h5, h6 -->
+    <!-- 1. Headings -->
     <h1>HTML Learning & Training</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
 
-    <!-- paragraph -->
+    <!-- 2. Paragraphs -->
     <p>
       HTML stands for HyperText Markup Language, the standard language used to
       create and structure content on the web. It acts as the skeleton of a
-      webpage, telling web browsers how to organize and display elements like
-      text, images, videos, and links.
+      webpage, organizing elements like text, images, videos, and links.
     </p>
-
-    <!-- hyper link -->
-    <a href="http://www.google.com/" target="_blank">Google</a><br>
-    <!-- <a href="http://www.google.com/" target="_parent">Google</a> -->
-    <!-- <a href="http://www.google.com/" target="_self">Google</a> -->
-    <!-- <a href="http://www.google.com/" target="_top">Google</a> -->
-
-    <!-- image -->
-    <img src="./img/lego batman.jpg" alt="lego batman" width="1000px" />
-
-    <!-- <img 
-    src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_1280.png"
-    alt="html logo"
-    width="100"> -->
-
-    <!-- block, inline -->
-
-    <p>HTML</p><p>HTML</p>
-
-    <span>HTML</span> </n> <span>HTML</span>
-
-    <!-- list -->
-
-    <ul>
-        <li>Item1</li>
-        <li>Item2</li>
-        <li>Item3</li>
-    </ul>
-
-    <ol>
-      <li>List1</li>
-      <li>List2</li>
-      <li>List3</li>
-    </ol>
-
-    <!-- text formatting -->
 
     <p>
-      <b>HTML</b> stands for <i><strong>HyperText Markup Language</strong></i>, the standard language used to
-      create and structure content on the web. It acts as the skeleton of a
-      webpage, telling web browsers how to organize and display elements like
-      text, images, videos, and links.
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Labore
+      perspiciatis sint officiis sunt.
     </p>
 
-   <p><mark>Lorem ipsum dolor sit amet.</mark></p>
+    <!-- 3. Hyperlinks -->
+    <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">
+      Google
+    </a>
 
-   <p><del>ndvfioengerovoingveinveori</del></p>
+    <br />
 
-   <p>H<sub>2</sub>O</p>
-   <p>CO<sub>2</sub></p>
+    <!-- 4. Images -->
+    <img src="./img/lego batman.jpg" alt="Lego Batman" width="1000" />
 
-   <p>100<sup>2</sup></p>
-   <!-- <sup>2</sup><p>100</p> -->
+    <!-- 5. Block and Inline Elements -->
 
-   <!-- image, video, audio -->
+    <!-- Block Elements -->
+    <p>HTML</p>
+    <p>HTML</p>
 
-   <img src="./img/myphoto.jpg" alt="myPhoto" width="100"><br>
+    <!-- Inline Elements -->
+    <span>HTML</span>
+    <span>HTML</span>
 
-   <!-- <video src="./video/First-Time-Lego-Setup (F1-ApexGP).mp4" controls muted loop autoplay></video> -->
-   <video src="./video/First-Time-Lego-Setup (F1-ApexGP).mp4" controls poster="./img/apexgp-lego.jpg" 
-   width="500"></video>
+    <!-- 6. Lists -->
 
-   <!-- <audio src="./audio/ဝေးသွားလည်း_(Remaster)_-_Big_Bag(256k).mp3" controls loop autoplay muted></audio> -->
-   <audio src="./audio/ဝေးသွားလည်း_(Remaster)_-_Big_Bag(256k).mp3" controls></audio>
+    <!-- Unordered List -->
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+    </ul>
 
-   <!-- div element, semantic element -->
+    <!-- Ordered List -->
+    <ol>
+      <li>List 1</li>
+      <li>List 2</li>
+      <li>List 3</li>
+    </ol>
 
-   <div>
-    <h1>This is Div element</h1>
-    <p><b>Div Element</b> is a <em><strong>container</strong></em> for other element. It contain many elements in this tag.</p>
-   </div>
+    <!-- 7. Text Formatting -->
+    <p>
+      <b>HTML</b> stands for <i><strong>HyperText Markup Language</strong></i
+      >, the standard language used to create and structure content on the web.
+    </p>
 
-   <article>If you goo at something, never do it for free!</article>
-   <nav></nav>
-   <aside></aside>
-   <img src="" alt="">
-   <table></table>
+    <p><mark>Lorem ipsum dolor sit amet.</mark></p>
 
-   <!-- iFrame & table -->
+    <p><del>Deleted text example</del></p>
 
-   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3820.097859596217!2d96.16287407461397!3d16.771806220247715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ec628dcd74e1%3A0xbaaf06caeac7ed21!2sGa%20Mone%20Pwint!5e0!3m2!1sen!2smm!4v1796981442683!5m2!1sen!2smm" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <p>H<sub>2</sub>O</p>
+    <p>CO<sub>2</sub></p>
 
-   <!-- Form -->
+    <p>100<sup>2</sup></p>
 
-   <form action="./about.html">
-    <input type="text" name="name" placeholder="Enter Your Name">
-    <input type="password" name="password" id="password" placeholder="Enter Your Password">
-    <input type="email" name="email" id="email" placeholder="Enter Your Email">
-    <input type="color" name="color" id="color">
-    <input type="datetime-local" name="local-datet-ime" id="localDateTime">
+    <!-- 8. Images, Video and Audio -->
 
-    <label for="checkbox">CSS</label>
-    <input type="checkbox" name="checkbox" id="checkbox">
+    <img src="./img/myphoto.jpg" alt="My Photo" width="100" />
 
-    <label for="radio">HTML</label>
-    <input type="radio" name="radio" id="radio">
+    <br />
 
-    <select name="category" id="category">
-      <option value="item1">Item1</option>
-      <option value="item2">Item2</option>
-      <option value="item3">Item3</option>
-    </select>
+    <video
+      src="./video/First-Time-Lego-Setup (F1-ApexGP).mp4"
+      controls
+      poster="./img/apexgp-lego.jpg"
+      width="500">
+      Your browser does not support the video element.
+    </video>
 
-    <textarea name="feedback" id="feedback"></textarea>
+    <br />
 
-    <button type="submit">Submit</button>
-    
-   </form>
+    <audio src="./audio/ဝေးသွားလည်း_(Remaster)_-_Big_Bag(256k).mp3" controls>
+      Your browser does not support the audio element.
+    </audio>
 
+    <!-- 9. Div and Semantic Elements -->
+
+    <div>
+      <h2>This is a Div Element</h2>
+
+      <p>
+        <b>Div Element</b> is a
+        <em><strong>container</strong></em>
+        for other HTML elements.
+      </p>
+    </div>
+
+    <article>
+      <p>If you are good at something, never do it for free!</p>
+    </article>
+
+    <header>
+      <h2>Website Header</h2>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <main>
+      <section>
+        <h2>Main Content</h2>
+        <p>This is the main content section.</p>
+      </section>
+    </main>
+
+    <aside>
+      <p>This is a sidebar.</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2026 HTML Training. All rights reserved.</p>
+    </footer>
+
+    <!-- 10. iFrame -->
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3820.097859596217!2d96.16287407461397!3d16.771806220247715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ec628dcd74e1%3A0xbaaf06caeac7ed21!2sGa%20Mone%20Pwint!5e0!3m2!1sen!2smm!4v1796981442683!5m2!1sen!2smm"
+      width="600"
+      height="450"
+      style="border: 0"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      title="Google Maps Location"></iframe>
+
+    <!-- 11. HTML Forms -->
+
+    <form action="./about.html" method="get">
+      <!-- Text Input -->
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" placeholder="Enter Your Name" />
+
+      <!-- Password Input -->
+      <label for="password">Password:</label>
+      <input
+        type="password"
+        name="password"
+        id="password"
+        placeholder="Enter Your Password" />
+
+      <!-- Email Input -->
+      <label for="email">Email:</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="Enter Your Email" />
+
+      <!-- Color Input -->
+      <label for="color">Choose Color:</label>
+      <input type="color" name="color" id="color" />
+
+      <!-- Date and Time Input -->
+      <label for="localDateTime">Date and Time:</label>
+      <input type="datetime-local" name="localDateTime" id="localDateTime" />
+
+      <!-- Checkbox -->
+      <label for="checkbox">CSS</label>
+      <input type="checkbox" name="skills" id="checkbox" value="css" />
+
+      <!-- Radio Buttons -->
+      <p>Select Your Course:</p>
+
+      <label for="html">HTML</label>
+      <input type="radio" name="course" id="html" value="html" />
+
+      <label for="css">CSS</label>
+      <input type="radio" name="course" id="css" value="css" />
+
+      <!-- Select Dropdown -->
+      <label for="category">Category:</label>
+
+      <select name="category" id="category">
+        <option value="">Select Category</option>
+        <option value="item1">Item 1</option>
+        <option value="item2">Item 2</option>
+        <option value="item3">Item 3</option>
+      </select>
+
+      <!-- Textarea -->
+      <label for="feedback">Feedback:</label>
+
+      <textarea
+        name="feedback"
+        id="feedback"
+        rows="5"
+        cols="30"
+        placeholder="Enter Your Feedback"></textarea>
+
+      <!-- Submit Button -->
+      <button type="submit">Submit</button>
+    </form>
   </body>
 </html>
