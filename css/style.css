@@ -1,6 +1,6 @@
-body {
+/* body {
     background-color: green;
-}
+} */
 
 h1 {
     color: cyan;
@@ -59,7 +59,7 @@ ol li {
 
 /* Child Selector */
 
-ul > li {
+/* ul > li {
     padding: 20px;
     border: 1px solid red;
     list-style: none;
@@ -68,10 +68,82 @@ ul > li {
 ol > li {
     border: 1px solid black;
     list-style: none;
-}
+} */
 
 /* ul > ol {
     padding: 20px;
     border: 1px solid black;
     list-style: none;
 } */
+
+/* Selector priority */
+
+/* li {
+    color: red;
+} */
+
+/* ol li {
+    color: blue;
+}
+
+ol li {
+    color: white;
+} */
+
+/* div ol li {
+    color: green;
+} */
+
+li {
+    list-style: none;
+}
+
+/* ol li {
+    color: blue;
+    background: black;
+} */
+
+ol li {
+    color: blue !important;
+}
+
+div ol li {
+    color: brown;
+}
+
+a {
+    color: blue;
+}
+
+a:hover {
+    color: green;
+}
+
+a:active {
+    color: red;
+}
+
+a:visited {
+    color: brown;
+}
+
+div ul {
+    list-style: none;
+    border: 1px solid red;
+}
+
+ul li:first-child {
+    color: red;
+}
+
+ul li:last-child {
+    color: blue;
+}
+
+ul li:nth-child(3) {
+    color: brown;
+}
+
+ul li:nth-child(2n) {
+    background: green;
+}
